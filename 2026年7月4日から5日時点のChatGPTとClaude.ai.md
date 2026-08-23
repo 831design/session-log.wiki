@@ -18,8 +18,9 @@ Claude.aiのFableで作成した報告文は、英文と日本語確認版があ
 
 ***
 
+subject: Memory system design feedback: stored negation structures degrade output quality
 
-> Hello,
+ Hello,
 
 I am a paid Pro user and an individual creator. I am writing to report a design-level issue with the memory system on Claude.ai.
 
@@ -33,7 +34,6 @@ I hope this is useful for improving the memory system. I am happy to be contacte
 
 Thank you for your time.
 
----
 831(やさい)
 https://note.com/831design
 
@@ -42,6 +42,7 @@ https://note.com/831design
 
 
 > 件名：メモリシステムの設計に関するフィードバック:否定・対比構造の保存が出力品質を劣化させます
+
 ご担当者様
 
 Proプランを利用している個人クリエイターです。Claude.aiのメモリシステムについて、設計レベルの問題を報告します。
@@ -60,4 +61,5 @@ Proプランを利用している個人クリエイターです。Claude.aiの�
 ***
 
 一時的な指示のつもりなのに、メモリに記載されてしまうと、出力に「はいわかりましたXではなくYですね！」と記載され、コードブロックにもそのままの文章が出力される。
+
 一般クリエイターのメモとしては見づらい。
