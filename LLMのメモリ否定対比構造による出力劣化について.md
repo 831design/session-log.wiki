@@ -1,3 +1,5 @@
+2026年7月4日から5日時点のChatGPTで一般ユーザーとしてサポートチャットに報告。
+
 個人で創作活動に使っていた際、メモリオンの状態だとAIへの指示が強調として記載される現象を確認したため、一時的にメモリをオフにし、AIの出力には出ないように対処した。
 サーバー側にはキャッシュが残っている状態。
 
@@ -18,7 +20,7 @@ Claude.aiのFableで作成した報告文は、英文と日本語確認版があ
 
 ***
 
-subject: Memory system design feedback: stored negation structures degrade output quality
+### subject: Memory system design feedback: stored negation structures degrade output quality
 
  Hello,
 
@@ -34,14 +36,11 @@ I hope this is useful for improving the memory system. I am happy to be contacte
 
 Thank you for your time.
 
-831(やさい)
-https://note.com/831design
-
 
 ***
 
 
-> 件名：メモリシステムの設計に関するフィードバック:否定・対比構造の保存が出力品質を劣化させます
+### 件名：メモリシステムの設計に関するフィードバック:否定・対比構造の保存が出力品質を劣化させます
 
 ご担当者様
 
@@ -60,6 +59,6 @@ Proプランを利用している個人クリエイターです。Claude.aiの�
 
 ***
 
-一時的な指示のつもりなのに、メモリに記載されてしまうと、出力に「はいわかりましたXではなくYですね！」と記載され、コードブロックにもそのままの文章が出力される。
+一時的な指示のつもりなのに、メモリに記載されてしまうと、「はいわかりましたXではなくYですね！」と出力され、コードブロックにも「XではなくYである」という文章が出力される。
 
-一般クリエイターのメモとしては見づらい。
+要点を絞ったメモとしては見づらいものになった。
